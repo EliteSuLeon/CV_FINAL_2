@@ -1,0 +1,5 @@
+torch 2.14.1+cu130 | numpy 2.4.6
+--- original setup: torch.manual_seed(1), no numpy seeding
+first draw of the 8 workers (epoch 0): [0.7809 0.494  0.6588 0.2969 0.8349 0.3629 0.0447 0.5128]
+identical numbers across workers: False
+identical numbers in epoch 0 and epoch 1: False

@@ -1,0 +1,518 @@
+Namespace(exp_name='dgcnn_1024pts_k20_full', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=250, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+Train 0, loss: 2.771854, train acc: 0.436279, train avg acc: 0.261570
+Test 0, loss: 2.317545, test acc: 0.581037, test avg acc: 0.450157, lr: 0.099996, epoch time: 154.2s, peak mem: 5316 MB
+Train 1, loss: 2.207999, train acc: 0.631616, train avg acc: 0.453349
+Test 1, loss: 2.000379, test acc: 0.717180, test avg acc: 0.587419, lr: 0.099984, epoch time: 162.6s, peak mem: 5353 MB
+Train 2, loss: 2.044261, train acc: 0.704194, train avg acc: 0.548009
+Test 2, loss: 1.882761, test acc: 0.777553, test avg acc: 0.675616, lr: 0.099965, epoch time: 163.1s, peak mem: 5353 MB
+Train 3, loss: 1.944637, train acc: 0.750305, train avg acc: 0.611239
+Test 3, loss: 1.762508, test acc: 0.814019, test avg acc: 0.715407, lr: 0.099937, epoch time: 161.8s, peak mem: 5353 MB
+Train 4, loss: 1.895500, train acc: 0.764251, train avg acc: 0.637904
+Test 4, loss: 1.776377, test acc: 0.812804, test avg acc: 0.722779, lr: 0.099902, epoch time: 162.6s, peak mem: 5353 MB
+Train 5, loss: 1.854371, train acc: 0.787459, train avg acc: 0.667807
+Test 5, loss: 1.690951, test acc: 0.837925, test avg acc: 0.725703, lr: 0.099859, epoch time: 162.0s, peak mem: 5353 MB
+Train 6, loss: 1.818101, train acc: 0.805476, train avg acc: 0.692664
+Test 6, loss: 1.700477, test acc: 0.850486, test avg acc: 0.732523, lr: 0.099809, epoch time: 162.3s, peak mem: 5353 MB
+Namespace(exp_name='dgcnn_1024pts_k20_full', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=250, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+RESUMED from checkpoints/dgcnn_1024pts_k20_full/models/checkpoint_last.t7 at epoch 6 (best test acc so far 0.837925)
+Train 6, loss: 1.818895, train acc: 0.803033, train avg acc: 0.692564
+Test 6, loss: 1.699634, test acc: 0.851702, test avg acc: 0.751134, lr: 0.099809, epoch time: 154.8s, peak mem: 5324 MB
+Train 7, loss: 1.794696, train acc: 0.813314, train avg acc: 0.710914
+Test 7, loss: 1.660046, test acc: 0.861021, test avg acc: 0.782756, lr: 0.099750, epoch time: 162.2s, peak mem: 5362 MB
+Train 8, loss: 1.769988, train acc: 0.819727, train avg acc: 0.720687
+Test 8, loss: 1.714735, test acc: 0.826175, test avg acc: 0.754692, lr: 0.099684, epoch time: 162.2s, peak mem: 5362 MB
+Train 9, loss: 1.755505, train acc: 0.833774, train avg acc: 0.744323
+Test 9, loss: 1.670577, test acc: 0.856564, test avg acc: 0.757395, lr: 0.099610, epoch time: 162.4s, peak mem: 5362 MB
+Train 10, loss: 1.730728, train acc: 0.839882, train avg acc: 0.746565
+Test 10, loss: 1.637788, test acc: 0.862237, test avg acc: 0.780157, lr: 0.099528, epoch time: 161.7s, peak mem: 5362 MB
+Train 11, loss: 1.716406, train acc: 0.845582, train avg acc: 0.758385
+Test 11, loss: 1.619351, test acc: 0.875203, test avg acc: 0.815483, lr: 0.099438, epoch time: 161.9s, peak mem: 5362 MB
+Train 12, loss: 1.701469, train acc: 0.853522, train avg acc: 0.770062
+Test 12, loss: 1.637402, test acc: 0.868314, test avg acc: 0.807884, lr: 0.099341, epoch time: 162.3s, peak mem: 5362 MB
+Train 13, loss: 1.691208, train acc: 0.858204, train avg acc: 0.778064
+Test 13, loss: 1.614890, test acc: 0.871961, test avg acc: 0.800977, lr: 0.099236, epoch time: 161.7s, peak mem: 5362 MB
+Train 14, loss: 1.675308, train acc: 0.861665, train avg acc: 0.783359
+Test 14, loss: 1.620514, test acc: 0.877634, test avg acc: 0.804645, lr: 0.099123, epoch time: 162.2s, peak mem: 5362 MB
+Train 15, loss: 1.673321, train acc: 0.865737, train avg acc: 0.791667
+Test 15, loss: 1.597813, test acc: 0.883712, test avg acc: 0.805593, lr: 0.099003, epoch time: 161.8s, peak mem: 5362 MB
+Train 16, loss: 1.667402, train acc: 0.866857, train avg acc: 0.794137
+Test 16, loss: 1.622189, test acc: 0.867504, test avg acc: 0.810587, lr: 0.098875, epoch time: 161.8s, peak mem: 5362 MB
+Train 17, loss: 1.657421, train acc: 0.872761, train avg acc: 0.802658
+Test 17, loss: 1.599012, test acc: 0.886143, test avg acc: 0.846541, lr: 0.098739, epoch time: 161.8s, peak mem: 5362 MB
+Train 18, loss: 1.652320, train acc: 0.876323, train avg acc: 0.807856
+Test 18, loss: 1.591832, test acc: 0.886143, test avg acc: 0.825669, lr: 0.098596, epoch time: 161.9s, peak mem: 5362 MB
+Train 19, loss: 1.644461, train acc: 0.877545, train avg acc: 0.810307
+Test 19, loss: 1.588417, test acc: 0.876823, test avg acc: 0.822453, lr: 0.098445, epoch time: 162.1s, peak mem: 5362 MB
+Train 20, loss: 1.642605, train acc: 0.877239, train avg acc: 0.808149
+Test 20, loss: 1.615065, test acc: 0.865478, test avg acc: 0.816326, lr: 0.098286, epoch time: 162.7s, peak mem: 5362 MB
+Train 21, loss: 1.633393, train acc: 0.883856, train avg acc: 0.816688
+Test 21, loss: 1.570068, test acc: 0.891410, test avg acc: 0.830337, lr: 0.098120, epoch time: 161.7s, peak mem: 5362 MB
+Train 22, loss: 1.632477, train acc: 0.880395, train avg acc: 0.816049
+Test 22, loss: 1.570650, test acc: 0.886953, test avg acc: 0.826756, lr: 0.097947, epoch time: 162.1s, peak mem: 5362 MB
+Train 23, loss: 1.626941, train acc: 0.884874, train avg acc: 0.820208
+Test 23, loss: 1.566430, test acc: 0.900729, test avg acc: 0.831297, lr: 0.097766, epoch time: 162.1s, peak mem: 5362 MB
+Train 24, loss: 1.624548, train acc: 0.883550, train avg acc: 0.818539
+Test 24, loss: 1.590552, test acc: 0.876823, test avg acc: 0.828093, lr: 0.097577, epoch time: 161.9s, peak mem: 5362 MB
+Train 25, loss: 1.616646, train acc: 0.888640, train avg acc: 0.827554
+Test 25, loss: 1.553038, test acc: 0.893841, test avg acc: 0.860913, lr: 0.097381, epoch time: 162.3s, peak mem: 5362 MB
+Train 26, loss: 1.610768, train acc: 0.888945, train avg acc: 0.829226
+Test 26, loss: 1.536600, test acc: 0.901135, test avg acc: 0.841773, lr: 0.097178, epoch time: 162.2s, peak mem: 5362 MB
+Train 27, loss: 1.608336, train acc: 0.893221, train avg acc: 0.832664
+Test 27, loss: 1.584303, test acc: 0.885737, test avg acc: 0.832017, lr: 0.096967, epoch time: 162.0s, peak mem: 5362 MB
+Train 28, loss: 1.606305, train acc: 0.888538, train avg acc: 0.828558
+Test 28, loss: 1.551498, test acc: 0.886953, test avg acc: 0.852477, lr: 0.096749, epoch time: 161.7s, peak mem: 5362 MB
+Train 29, loss: 1.596507, train acc: 0.894951, train avg acc: 0.835000
+Test 29, loss: 1.587909, test acc: 0.874392, test avg acc: 0.837622, lr: 0.096524, epoch time: 161.5s, peak mem: 5362 MB
+Train 30, loss: 1.588246, train acc: 0.898514, train avg acc: 0.840643
+Test 30, loss: 1.604342, test acc: 0.877634, test avg acc: 0.827244, lr: 0.096291, epoch time: 161.4s, peak mem: 5362 MB
+Train 31, loss: 1.593356, train acc: 0.895358, train avg acc: 0.840423
+Test 31, loss: 1.588123, test acc: 0.876013, test avg acc: 0.839192, lr: 0.096051, epoch time: 161.4s, peak mem: 5362 MB
+Train 32, loss: 1.588618, train acc: 0.900550, train avg acc: 0.846484
+Test 32, loss: 1.590863, test acc: 0.877634, test avg acc: 0.815459, lr: 0.095804, epoch time: 161.5s, peak mem: 5362 MB
+Train 33, loss: 1.592889, train acc: 0.895867, train avg acc: 0.839742
+Test 33, loss: 1.551650, test acc: 0.899109, test avg acc: 0.850593, lr: 0.095550, epoch time: 161.5s, peak mem: 5362 MB
+Train 34, loss: 1.587317, train acc: 0.895562, train avg acc: 0.839620
+Test 34, loss: 1.555244, test acc: 0.891005, test avg acc: 0.845959, lr: 0.095289, epoch time: 161.3s, peak mem: 5362 MB
+Train 35, loss: 1.577486, train acc: 0.903502, train avg acc: 0.850170
+Test 35, loss: 1.591591, test acc: 0.862642, test avg acc: 0.825448, lr: 0.095021, epoch time: 161.6s, peak mem: 5362 MB
+Train 36, loss: 1.583012, train acc: 0.901466, train avg acc: 0.845856
+Test 36, loss: 1.573355, test acc: 0.887763, test avg acc: 0.834012, lr: 0.094745, epoch time: 161.5s, peak mem: 5362 MB
+Train 37, loss: 1.580364, train acc: 0.897903, train avg acc: 0.845037
+Test 37, loss: 1.565852, test acc: 0.890600, test avg acc: 0.844808, lr: 0.094463, epoch time: 161.3s, peak mem: 5362 MB
+Train 38, loss: 1.572333, train acc: 0.906454, train avg acc: 0.855269
+Test 38, loss: 1.546912, test acc: 0.893031, test avg acc: 0.857267, lr: 0.094173, epoch time: 161.5s, peak mem: 5362 MB
+Train 39, loss: 1.568825, train acc: 0.906657, train avg acc: 0.853642
+Test 39, loss: 1.582879, test acc: 0.877634, test avg acc: 0.843500, lr: 0.093877, epoch time: 161.4s, peak mem: 5362 MB
+Train 40, loss: 1.570966, train acc: 0.903298, train avg acc: 0.853161
+Test 40, loss: 1.527666, test acc: 0.896677, test avg acc: 0.842081, lr: 0.093574, epoch time: 161.5s, peak mem: 5362 MB
+Train 41, loss: 1.568789, train acc: 0.906046, train avg acc: 0.857155
+Test 41, loss: 1.569656, test acc: 0.876418, test avg acc: 0.829634, lr: 0.093264, epoch time: 161.6s, peak mem: 5362 MB
+Train 42, loss: 1.565503, train acc: 0.904112, train avg acc: 0.852665
+Test 42, loss: 1.550885, test acc: 0.892220, test avg acc: 0.852767, lr: 0.092948, epoch time: 162.0s, peak mem: 5362 MB
+Train 43, loss: 1.567152, train acc: 0.905843, train avg acc: 0.853567
+Test 43, loss: 1.531439, test acc: 0.897488, test avg acc: 0.852721, lr: 0.092624, epoch time: 162.2s, peak mem: 5362 MB
+Train 44, loss: 1.566866, train acc: 0.906046, train avg acc: 0.856070
+Test 44, loss: 1.570841, test acc: 0.877229, test avg acc: 0.841180, lr: 0.092294, epoch time: 162.2s, peak mem: 5362 MB
+Train 45, loss: 1.560946, train acc: 0.909711, train avg acc: 0.859398
+Test 45, loss: 1.576857, test acc: 0.897893, test avg acc: 0.847756, lr: 0.091958, epoch time: 161.7s, peak mem: 5362 MB
+Train 46, loss: 1.558318, train acc: 0.911238, train avg acc: 0.867937
+Test 46, loss: 1.551523, test acc: 0.896677, test avg acc: 0.842023, lr: 0.091614, epoch time: 162.3s, peak mem: 5362 MB
+Train 47, loss: 1.548102, train acc: 0.913884, train avg acc: 0.865467
+Test 47, loss: 1.567704, test acc: 0.894652, test avg acc: 0.829843, lr: 0.091265, epoch time: 162.3s, peak mem: 5362 MB
+Train 48, loss: 1.545365, train acc: 0.913579, train avg acc: 0.866322
+Test 48, loss: 1.541646, test acc: 0.895057, test avg acc: 0.856360, lr: 0.090909, epoch time: 162.2s, peak mem: 5362 MB
+Train 49, loss: 1.556505, train acc: 0.911034, train avg acc: 0.861496
+Test 49, loss: 1.562836, test acc: 0.880875, test avg acc: 0.850256, lr: 0.090546, epoch time: 162.0s, peak mem: 5362 MB
+Train 50, loss: 1.550163, train acc: 0.913375, train avg acc: 0.868340
+Test 50, loss: 1.539242, test acc: 0.888979, test avg acc: 0.851378, lr: 0.090178, epoch time: 161.6s, peak mem: 5362 MB
+Train 51, loss: 1.545268, train acc: 0.916633, train avg acc: 0.874448
+Test 51, loss: 1.565940, test acc: 0.894652, test avg acc: 0.870599, lr: 0.089803, epoch time: 161.8s, peak mem: 5362 MB
+Train 52, loss: 1.545701, train acc: 0.912256, train avg acc: 0.864057
+Test 52, loss: 1.628908, test acc: 0.880065, test avg acc: 0.834779, lr: 0.089421, epoch time: 161.9s, peak mem: 5362 MB
+Train 53, loss: 1.544674, train acc: 0.915818, train avg acc: 0.868238
+Test 53, loss: 1.523417, test acc: 0.902755, test avg acc: 0.857052, lr: 0.089034, epoch time: 162.0s, peak mem: 5362 MB
+Train 54, loss: 1.543453, train acc: 0.917447, train avg acc: 0.872976
+Test 54, loss: 1.545265, test acc: 0.908833, test avg acc: 0.861715, lr: 0.088640, epoch time: 161.7s, peak mem: 5362 MB
+Train 55, loss: 1.544833, train acc: 0.915818, train avg acc: 0.873123
+Test 55, loss: 1.566551, test acc: 0.875608, test avg acc: 0.839890, lr: 0.088241, epoch time: 161.6s, peak mem: 5362 MB
+Train 56, loss: 1.538057, train acc: 0.919178, train avg acc: 0.876131
+Test 56, loss: 1.504637, test acc: 0.902755, test avg acc: 0.856186, lr: 0.087835, epoch time: 161.5s, peak mem: 5362 MB
+Train 57, loss: 1.537637, train acc: 0.916836, train avg acc: 0.872477
+Test 57, loss: 1.549158, test acc: 0.899109, test avg acc: 0.848715, lr: 0.087424, epoch time: 161.7s, peak mem: 5362 MB
+Train 58, loss: 1.526205, train acc: 0.925692, train avg acc: 0.888025
+Test 58, loss: 1.539040, test acc: 0.896272, test avg acc: 0.851727, lr: 0.087007, epoch time: 161.9s, peak mem: 5362 MB
+Train 59, loss: 1.529640, train acc: 0.920806, train avg acc: 0.878774
+Test 59, loss: 1.558567, test acc: 0.876013, test avg acc: 0.830047, lr: 0.086584, epoch time: 161.7s, peak mem: 5362 MB
+Train 60, loss: 1.535893, train acc: 0.918058, train avg acc: 0.873768
+Test 60, loss: 1.547426, test acc: 0.890600, test avg acc: 0.840372, lr: 0.086155, epoch time: 161.8s, peak mem: 5362 MB
+Train 61, loss: 1.530249, train acc: 0.920704, train avg acc: 0.878345
+Test 61, loss: 1.543102, test acc: 0.888169, test avg acc: 0.832517, lr: 0.085721, epoch time: 161.4s, peak mem: 5362 MB
+Train 62, loss: 1.529365, train acc: 0.921722, train avg acc: 0.879720
+Test 62, loss: 1.528731, test acc: 0.896677, test avg acc: 0.851087, lr: 0.085281, epoch time: 161.7s, peak mem: 5362 MB
+Train 63, loss: 1.531784, train acc: 0.919076, train avg acc: 0.874005
+Test 63, loss: 1.499948, test acc: 0.907212, test avg acc: 0.862378, lr: 0.084836, epoch time: 161.8s, peak mem: 5362 MB
+Train 64, loss: 1.530022, train acc: 0.921315, train avg acc: 0.877904
+Test 64, loss: 1.510759, test acc: 0.903160, test avg acc: 0.868262, lr: 0.084385, epoch time: 161.8s, peak mem: 5362 MB
+Train 65, loss: 1.524300, train acc: 0.923453, train avg acc: 0.884065
+Test 65, loss: 1.543196, test acc: 0.886143, test avg acc: 0.864273, lr: 0.083929, epoch time: 161.4s, peak mem: 5362 MB
+Train 66, loss: 1.523700, train acc: 0.923046, train avg acc: 0.879004
+Test 66, loss: 1.631377, test acc: 0.861426, test avg acc: 0.831238, lr: 0.083468, epoch time: 161.3s, peak mem: 5362 MB
+Train 67, loss: 1.521822, train acc: 0.924369, train avg acc: 0.884644
+Test 67, loss: 1.533331, test acc: 0.907212, test avg acc: 0.866302, lr: 0.083001, epoch time: 161.7s, peak mem: 5362 MB
+Train 68, loss: 1.519622, train acc: 0.923351, train avg acc: 0.883748
+Test 68, loss: 1.532233, test acc: 0.888979, test avg acc: 0.846709, lr: 0.082529, epoch time: 161.4s, peak mem: 5362 MB
+Train 69, loss: 1.522970, train acc: 0.920704, train avg acc: 0.881368
+Test 69, loss: 1.552860, test acc: 0.882901, test avg acc: 0.857657, lr: 0.082052, epoch time: 161.3s, peak mem: 5362 MB
+Train 70, loss: 1.525030, train acc: 0.922028, train avg acc: 0.881963
+Test 70, loss: 1.531039, test acc: 0.903971, test avg acc: 0.854017, lr: 0.081571, epoch time: 161.5s, peak mem: 5362 MB
+Train 71, loss: 1.514161, train acc: 0.926812, train avg acc: 0.888612
+Test 71, loss: 1.507251, test acc: 0.900324, test avg acc: 0.855256, lr: 0.081084, epoch time: 161.4s, peak mem: 5362 MB
+Train 72, loss: 1.517505, train acc: 0.924674, train avg acc: 0.886207
+Test 72, loss: 1.517259, test acc: 0.898298, test avg acc: 0.865384, lr: 0.080593, epoch time: 161.3s, peak mem: 5362 MB
+Train 73, loss: 1.508872, train acc: 0.926201, train avg acc: 0.886905
+Test 73, loss: 1.508634, test acc: 0.906402, test avg acc: 0.859250, lr: 0.080096, epoch time: 161.6s, peak mem: 5362 MB
+Train 74, loss: 1.515622, train acc: 0.925285, train avg acc: 0.885665
+Test 74, loss: 1.541831, test acc: 0.898298, test avg acc: 0.857047, lr: 0.079595, epoch time: 161.7s, peak mem: 5362 MB
+Train 75, loss: 1.514235, train acc: 0.928135, train avg acc: 0.891428
+Test 75, loss: 1.517845, test acc: 0.901945, test avg acc: 0.870855, lr: 0.079090, epoch time: 161.6s, peak mem: 5362 MB
+Train 76, loss: 1.507117, train acc: 0.926710, train avg acc: 0.888263
+Test 76, loss: 1.550148, test acc: 0.891815, test avg acc: 0.860326, lr: 0.078580, epoch time: 161.8s, peak mem: 5362 MB
+Train 77, loss: 1.512875, train acc: 0.928135, train avg acc: 0.889531
+Test 77, loss: 1.560500, test acc: 0.895867, test avg acc: 0.855855, lr: 0.078065, epoch time: 161.5s, peak mem: 5362 MB
+Train 78, loss: 1.513222, train acc: 0.927524, train avg acc: 0.888942
+Test 78, loss: 1.504509, test acc: 0.907212, test avg acc: 0.866831, lr: 0.077547, epoch time: 161.7s, peak mem: 5362 MB
+Train 79, loss: 1.505509, train acc: 0.930985, train avg acc: 0.894742
+Test 79, loss: 1.558475, test acc: 0.891410, test avg acc: 0.861198, lr: 0.077023, epoch time: 162.3s, peak mem: 5362 MB
+Train 80, loss: 1.500201, train acc: 0.932919, train avg acc: 0.897672
+Test 80, loss: 1.525754, test acc: 0.890600, test avg acc: 0.852320, lr: 0.076496, epoch time: 162.2s, peak mem: 5362 MB
+Train 81, loss: 1.501354, train acc: 0.930171, train avg acc: 0.894830
+Test 81, loss: 1.541108, test acc: 0.894652, test avg acc: 0.857733, lr: 0.075965, epoch time: 162.2s, peak mem: 5362 MB
+Train 82, loss: 1.501729, train acc: 0.933123, train avg acc: 0.898677
+Test 82, loss: 1.528612, test acc: 0.912885, test avg acc: 0.871378, lr: 0.075429, epoch time: 161.7s, peak mem: 5362 MB
+Train 83, loss: 1.502486, train acc: 0.928848, train avg acc: 0.892303
+Test 83, loss: 1.538062, test acc: 0.883712, test avg acc: 0.851267, lr: 0.074890, epoch time: 161.7s, peak mem: 5362 MB
+Train 84, loss: 1.494366, train acc: 0.935668, train avg acc: 0.902139
+Test 84, loss: 1.538484, test acc: 0.886548, test avg acc: 0.859948, lr: 0.074347, epoch time: 161.8s, peak mem: 5362 MB
+Train 85, loss: 1.496198, train acc: 0.934344, train avg acc: 0.898860
+Test 85, loss: 1.510453, test acc: 0.903160, test avg acc: 0.868250, lr: 0.073800, epoch time: 161.7s, peak mem: 5362 MB
+Train 86, loss: 1.488738, train acc: 0.935464, train avg acc: 0.900971
+Test 86, loss: 1.483346, test acc: 0.915721, test avg acc: 0.876517, lr: 0.073249, epoch time: 161.4s, peak mem: 5362 MB
+Train 87, loss: 1.489869, train acc: 0.935973, train avg acc: 0.901147
+Test 87, loss: 1.563228, test acc: 0.878849, test avg acc: 0.858895, lr: 0.072695, epoch time: 161.5s, peak mem: 5362 MB
+Train 88, loss: 1.490089, train acc: 0.935261, train avg acc: 0.901118
+Test 88, loss: 1.531480, test acc: 0.895867, test avg acc: 0.863727, lr: 0.072137, epoch time: 161.5s, peak mem: 5362 MB
+Train 89, loss: 1.484446, train acc: 0.940452, train avg acc: 0.910693
+Test 89, loss: 1.511450, test acc: 0.907618, test avg acc: 0.868052, lr: 0.071576, epoch time: 161.2s, peak mem: 5362 MB
+Train 90, loss: 1.489244, train acc: 0.935261, train avg acc: 0.902728
+Test 90, loss: 1.557169, test acc: 0.884522, test avg acc: 0.838308, lr: 0.071012, epoch time: 161.5s, peak mem: 5362 MB
+Train 91, loss: 1.486179, train acc: 0.939434, train avg acc: 0.907885
+Test 91, loss: 1.531398, test acc: 0.888979, test avg acc: 0.859320, lr: 0.070444, epoch time: 162.1s, peak mem: 5362 MB
+Train 92, loss: 1.484882, train acc: 0.937704, train avg acc: 0.905721
+Test 92, loss: 1.498011, test acc: 0.903566, test avg acc: 0.862384, lr: 0.069873, epoch time: 161.6s, peak mem: 5362 MB
+Train 93, loss: 1.484543, train acc: 0.938416, train avg acc: 0.908224
+Test 93, loss: 1.534565, test acc: 0.900324, test avg acc: 0.865884, lr: 0.069299, epoch time: 161.6s, peak mem: 5362 MB
+Namespace(exp_name='dgcnn_1024pts_k20_full', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=250, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+RESUMED from checkpoints/dgcnn_1024pts_k20_full/models/checkpoint_last.t7 at epoch 94 (best test acc so far 0.915721)
+Train 94, loss: 1.486431, train acc: 0.939841, train avg acc: 0.908801
+Test 94, loss: 1.525605, test acc: 0.909643, test avg acc: 0.864959, lr: 0.068722, epoch time: 152.1s, peak mem: 5324 MB
+Train 95, loss: 1.481192, train acc: 0.940350, train avg acc: 0.908433
+Test 95, loss: 1.503855, test acc: 0.900729, test avg acc: 0.861052, lr: 0.068142, epoch time: 151.6s, peak mem: 5362 MB
+Train 96, loss: 1.480679, train acc: 0.940757, train avg acc: 0.909552
+Test 96, loss: 1.527165, test acc: 0.904781, test avg acc: 0.873076, lr: 0.067560, epoch time: 151.5s, peak mem: 5362 MB
+Train 97, loss: 1.484297, train acc: 0.938213, train avg acc: 0.907519
+Test 97, loss: 1.509851, test acc: 0.895867, test avg acc: 0.864581, lr: 0.066975, epoch time: 151.4s, peak mem: 5362 MB
+Train 98, loss: 1.482305, train acc: 0.940147, train avg acc: 0.909036
+Test 98, loss: 1.505649, test acc: 0.901945, test avg acc: 0.868826, lr: 0.066387, epoch time: 152.1s, peak mem: 5362 MB
+Train 99, loss: 1.476267, train acc: 0.942590, train avg acc: 0.914724
+Test 99, loss: 1.526401, test acc: 0.897083, test avg acc: 0.867151, lr: 0.065796, epoch time: 151.6s, peak mem: 5362 MB
+Train 100, loss: 1.479345, train acc: 0.938620, train avg acc: 0.904245
+Test 100, loss: 1.494971, test acc: 0.910454, test avg acc: 0.867052, lr: 0.065204, epoch time: 151.6s, peak mem: 5362 MB
+Train 101, loss: 1.473302, train acc: 0.944116, train avg acc: 0.915825
+Test 101, loss: 1.492180, test acc: 0.908833, test avg acc: 0.868087, lr: 0.064608, epoch time: 151.9s, peak mem: 5362 MB
+Train 102, loss: 1.469859, train acc: 0.945847, train avg acc: 0.917361
+Test 102, loss: 1.519637, test acc: 0.910859, test avg acc: 0.873953, lr: 0.064011, epoch time: 151.3s, peak mem: 5362 MB
+Train 103, loss: 1.474258, train acc: 0.941572, train avg acc: 0.913858
+Test 103, loss: 1.505924, test acc: 0.909238, test avg acc: 0.871878, lr: 0.063412, epoch time: 152.1s, peak mem: 5362 MB
+Train 104, loss: 1.477648, train acc: 0.939841, train avg acc: 0.908497
+Test 104, loss: 1.528170, test acc: 0.888169, test avg acc: 0.863593, lr: 0.062810, epoch time: 151.3s, peak mem: 5362 MB
+Train 105, loss: 1.463774, train acc: 0.948799, train avg acc: 0.920347
+Test 105, loss: 1.507967, test acc: 0.912885, test avg acc: 0.881029, lr: 0.062207, epoch time: 152.0s, peak mem: 5362 MB
+Train 106, loss: 1.465740, train acc: 0.945440, train avg acc: 0.915684
+Test 106, loss: 1.509999, test acc: 0.901540, test avg acc: 0.870593, lr: 0.061601, epoch time: 151.9s, peak mem: 5362 MB
+Train 107, loss: 1.466093, train acc: 0.947781, train avg acc: 0.920816
+Test 107, loss: 1.489897, test acc: 0.910049, test avg acc: 0.874581, lr: 0.060994, epoch time: 151.7s, peak mem: 5362 MB
+Train 108, loss: 1.464412, train acc: 0.945440, train avg acc: 0.918228
+Test 108, loss: 1.532238, test acc: 0.897083, test avg acc: 0.873000, lr: 0.060386, epoch time: 151.7s, peak mem: 5362 MB
+Train 109, loss: 1.462178, train acc: 0.946865, train avg acc: 0.920567
+Test 109, loss: 1.499238, test acc: 0.900324, test avg acc: 0.866686, lr: 0.059775, epoch time: 152.0s, peak mem: 5362 MB
+Train 110, loss: 1.462378, train acc: 0.947883, train avg acc: 0.920007
+Test 110, loss: 1.495002, test acc: 0.914100, test avg acc: 0.875564, lr: 0.059164, epoch time: 152.3s, peak mem: 5362 MB
+Train 111, loss: 1.458807, train acc: 0.948290, train avg acc: 0.920086
+Test 111, loss: 1.483238, test acc: 0.917342, test avg acc: 0.874802, lr: 0.058551, epoch time: 151.6s, peak mem: 5362 MB
+Train 112, loss: 1.461229, train acc: 0.946254, train avg acc: 0.917687
+Test 112, loss: 1.481308, test acc: 0.912885, test avg acc: 0.878762, lr: 0.057936, epoch time: 152.1s, peak mem: 5362 MB
+Train 113, loss: 1.455660, train acc: 0.951140, train avg acc: 0.923483
+Test 113, loss: 1.493304, test acc: 0.906402, test avg acc: 0.872930, lr: 0.057321, epoch time: 151.4s, peak mem: 5362 MB
+Train 114, loss: 1.453500, train acc: 0.950224, train avg acc: 0.923764
+Test 114, loss: 1.503357, test acc: 0.911264, test avg acc: 0.880180, lr: 0.056704, epoch time: 151.7s, peak mem: 5362 MB
+Train 115, loss: 1.453324, train acc: 0.949511, train avg acc: 0.922003
+Test 115, loss: 1.495431, test acc: 0.900729, test avg acc: 0.870128, lr: 0.056086, epoch time: 151.6s, peak mem: 5362 MB
+Train 116, loss: 1.458831, train acc: 0.948799, train avg acc: 0.923493
+Test 116, loss: 1.496234, test acc: 0.912480, test avg acc: 0.877547, lr: 0.055468, epoch time: 151.7s, peak mem: 5362 MB
+Train 117, loss: 1.451731, train acc: 0.950529, train avg acc: 0.924406
+Test 117, loss: 1.520850, test acc: 0.895057, test avg acc: 0.858424, lr: 0.054849, epoch time: 151.9s, peak mem: 5362 MB
+Train 118, loss: 1.449943, train acc: 0.951954, train avg acc: 0.929670
+Test 118, loss: 1.492918, test acc: 0.897893, test avg acc: 0.871424, lr: 0.054229, epoch time: 151.4s, peak mem: 5362 MB
+Train 119, loss: 1.450539, train acc: 0.952260, train avg acc: 0.927125
+Test 119, loss: 1.482439, test acc: 0.915316, test avg acc: 0.873419, lr: 0.053608, epoch time: 152.1s, peak mem: 5362 MB
+Train 120, loss: 1.449197, train acc: 0.951853, train avg acc: 0.925733
+Test 120, loss: 1.521233, test acc: 0.906402, test avg acc: 0.862471, lr: 0.052987, epoch time: 151.5s, peak mem: 5362 MB
+Train 121, loss: 1.445717, train acc: 0.954194, train avg acc: 0.928824
+Test 121, loss: 1.522797, test acc: 0.897893, test avg acc: 0.857587, lr: 0.052366, epoch time: 151.9s, peak mem: 5362 MB
+Train 122, loss: 1.441126, train acc: 0.956433, train avg acc: 0.934633
+Test 122, loss: 1.503348, test acc: 0.901135, test avg acc: 0.868715, lr: 0.051744, epoch time: 151.3s, peak mem: 5362 MB
+Train 123, loss: 1.442235, train acc: 0.953685, train avg acc: 0.929379
+Test 123, loss: 1.479287, test acc: 0.914911, test avg acc: 0.881866, lr: 0.051122, epoch time: 152.0s, peak mem: 5362 MB
+Train 124, loss: 1.446052, train acc: 0.953583, train avg acc: 0.928531
+Test 124, loss: 1.499569, test acc: 0.907212, test avg acc: 0.868372, lr: 0.050500, epoch time: 151.2s, peak mem: 5362 MB
+Train 125, loss: 1.438108, train acc: 0.956942, train avg acc: 0.933105
+Test 125, loss: 1.493717, test acc: 0.902350, test avg acc: 0.879791, lr: 0.049878, epoch time: 151.7s, peak mem: 5362 MB
+Train 126, loss: 1.439833, train acc: 0.956535, train avg acc: 0.935677
+Test 126, loss: 1.488296, test acc: 0.906807, test avg acc: 0.876076, lr: 0.049256, epoch time: 151.3s, peak mem: 5362 MB
+Train 127, loss: 1.437884, train acc: 0.957757, train avg acc: 0.935029
+Test 127, loss: 1.475742, test acc: 0.916532, test avg acc: 0.880006, lr: 0.048634, epoch time: 151.6s, peak mem: 5362 MB
+Train 128, loss: 1.435246, train acc: 0.957553, train avg acc: 0.936759
+Test 128, loss: 1.523478, test acc: 0.894652, test avg acc: 0.856930, lr: 0.048013, epoch time: 151.2s, peak mem: 5362 MB
+Train 129, loss: 1.434834, train acc: 0.957349, train avg acc: 0.935360
+Test 129, loss: 1.468811, test acc: 0.912480, test avg acc: 0.871087, lr: 0.047392, epoch time: 152.0s, peak mem: 5362 MB
+Train 130, loss: 1.436289, train acc: 0.956535, train avg acc: 0.935386
+Test 130, loss: 1.522521, test acc: 0.898703, test avg acc: 0.861180, lr: 0.046771, epoch time: 151.3s, peak mem: 5362 MB
+Train 131, loss: 1.430152, train acc: 0.961421, train avg acc: 0.941154
+Test 131, loss: 1.479534, test acc: 0.912885, test avg acc: 0.883430, lr: 0.046151, epoch time: 151.8s, peak mem: 5362 MB
+Train 132, loss: 1.430637, train acc: 0.959894, train avg acc: 0.940157
+Test 132, loss: 1.498613, test acc: 0.902755, test avg acc: 0.871424, lr: 0.045532, epoch time: 151.6s, peak mem: 5362 MB
+Train 133, loss: 1.432311, train acc: 0.960098, train avg acc: 0.940304
+Test 133, loss: 1.478905, test acc: 0.912075, test avg acc: 0.880872, lr: 0.044914, epoch time: 151.8s, peak mem: 5362 MB
+Train 134, loss: 1.431299, train acc: 0.957553, train avg acc: 0.932503
+Test 134, loss: 1.488454, test acc: 0.914506, test avg acc: 0.880599, lr: 0.044296, epoch time: 151.5s, peak mem: 5362 MB
+Train 135, loss: 1.427687, train acc: 0.960505, train avg acc: 0.938807
+Test 135, loss: 1.482326, test acc: 0.906402, test avg acc: 0.868791, lr: 0.043679, epoch time: 151.9s, peak mem: 5362 MB
+Train 136, loss: 1.424356, train acc: 0.961319, train avg acc: 0.944006
+Test 136, loss: 1.479888, test acc: 0.918963, test avg acc: 0.879424, lr: 0.043064, epoch time: 151.5s, peak mem: 5362 MB
+Train 137, loss: 1.425011, train acc: 0.961014, train avg acc: 0.940977
+Test 137, loss: 1.489649, test acc: 0.904376, test avg acc: 0.877634, lr: 0.042449, epoch time: 151.8s, peak mem: 5362 MB
+Train 138, loss: 1.424191, train acc: 0.961217, train avg acc: 0.941740
+Test 138, loss: 1.487039, test acc: 0.900324, test avg acc: 0.873622, lr: 0.041836, epoch time: 151.6s, peak mem: 5362 MB
+Train 139, loss: 1.418363, train acc: 0.962541, train avg acc: 0.944774
+Test 139, loss: 1.482615, test acc: 0.906402, test avg acc: 0.886494, lr: 0.041225, epoch time: 151.7s, peak mem: 5362 MB
+Train 140, loss: 1.417304, train acc: 0.964577, train avg acc: 0.945075
+Test 140, loss: 1.475338, test acc: 0.909643, test avg acc: 0.869128, lr: 0.040614, epoch time: 151.6s, peak mem: 5362 MB
+Train 141, loss: 1.421307, train acc: 0.962439, train avg acc: 0.943401
+Test 141, loss: 1.473760, test acc: 0.916937, test avg acc: 0.883372, lr: 0.040006, epoch time: 151.7s, peak mem: 5362 MB
+Train 142, loss: 1.413667, train acc: 0.965798, train avg acc: 0.946420
+Test 142, loss: 1.484607, test acc: 0.907212, test avg acc: 0.880878, lr: 0.039399, epoch time: 151.6s, peak mem: 5362 MB
+Train 143, loss: 1.414774, train acc: 0.965900, train avg acc: 0.947071
+Test 143, loss: 1.485048, test acc: 0.902350, test avg acc: 0.881390, lr: 0.038793, epoch time: 151.6s, peak mem: 5362 MB
+Train 144, loss: 1.409873, train acc: 0.967834, train avg acc: 0.948281
+Test 144, loss: 1.460895, test acc: 0.920583, test avg acc: 0.885709, lr: 0.038190, epoch time: 151.4s, peak mem: 5362 MB
+Train 145, loss: 1.414365, train acc: 0.963660, train avg acc: 0.942617
+Test 145, loss: 1.474980, test acc: 0.910859, test avg acc: 0.878355, lr: 0.037588, epoch time: 151.9s, peak mem: 5362 MB
+Train 146, loss: 1.410229, train acc: 0.968139, train avg acc: 0.953119
+Test 146, loss: 1.500240, test acc: 0.912480, test avg acc: 0.881180, lr: 0.036989, epoch time: 151.6s, peak mem: 5362 MB
+Train 147, loss: 1.403614, train acc: 0.970175, train avg acc: 0.956507
+Test 147, loss: 1.489098, test acc: 0.906807, test avg acc: 0.878709, lr: 0.036392, epoch time: 151.5s, peak mem: 5362 MB
+Train 148, loss: 1.408136, train acc: 0.968343, train avg acc: 0.952590
+Test 148, loss: 1.465521, test acc: 0.911669, test avg acc: 0.870302, lr: 0.035796, epoch time: 151.5s, peak mem: 5362 MB
+Train 149, loss: 1.408476, train acc: 0.967630, train avg acc: 0.950231
+Test 149, loss: 1.465225, test acc: 0.909643, test avg acc: 0.877116, lr: 0.035204, epoch time: 151.4s, peak mem: 5362 MB
+Train 150, loss: 1.406138, train acc: 0.969055, train avg acc: 0.954470
+Test 150, loss: 1.467101, test acc: 0.917342, test avg acc: 0.877122, lr: 0.034613, epoch time: 151.4s, peak mem: 5362 MB
+Train 151, loss: 1.406253, train acc: 0.969157, train avg acc: 0.954031
+Test 151, loss: 1.502250, test acc: 0.905997, test avg acc: 0.880907, lr: 0.034025, epoch time: 151.7s, peak mem: 5362 MB
+Train 152, loss: 1.402426, train acc: 0.970175, train avg acc: 0.953795
+Test 152, loss: 1.497413, test acc: 0.899514, test avg acc: 0.873035, lr: 0.033440, epoch time: 152.0s, peak mem: 5362 MB
+Train 153, loss: 1.400543, train acc: 0.969768, train avg acc: 0.953801
+Test 153, loss: 1.496251, test acc: 0.903160, test avg acc: 0.874413, lr: 0.032858, epoch time: 151.5s, peak mem: 5362 MB
+Train 154, loss: 1.399142, train acc: 0.972211, train avg acc: 0.958173
+Test 154, loss: 1.474857, test acc: 0.913695, test avg acc: 0.884000, lr: 0.032278, epoch time: 152.2s, peak mem: 5362 MB
+Train 155, loss: 1.398685, train acc: 0.971193, train avg acc: 0.955349
+Test 155, loss: 1.483397, test acc: 0.904781, test avg acc: 0.880006, lr: 0.031701, epoch time: 151.4s, peak mem: 5362 MB
+Train 156, loss: 1.391815, train acc: 0.974450, train avg acc: 0.961141
+Test 156, loss: 1.471525, test acc: 0.914911, test avg acc: 0.882285, lr: 0.031127, epoch time: 151.8s, peak mem: 5362 MB
+Train 157, loss: 1.399399, train acc: 0.971804, train avg acc: 0.956788
+Test 157, loss: 1.472505, test acc: 0.911669, test avg acc: 0.878663, lr: 0.030556, epoch time: 151.6s, peak mem: 5362 MB
+Train 158, loss: 1.396119, train acc: 0.972211, train avg acc: 0.960651
+Test 158, loss: 1.486213, test acc: 0.909238, test avg acc: 0.880110, lr: 0.029988, epoch time: 151.5s, peak mem: 5362 MB
+Train 159, loss: 1.394546, train acc: 0.972313, train avg acc: 0.955705
+Test 159, loss: 1.458191, test acc: 0.913290, test avg acc: 0.881913, lr: 0.029424, epoch time: 151.6s, peak mem: 5362 MB
+Train 160, loss: 1.390134, train acc: 0.973534, train avg acc: 0.957808
+Test 160, loss: 1.473414, test acc: 0.905186, test avg acc: 0.881372, lr: 0.028863, epoch time: 152.0s, peak mem: 5362 MB
+Train 161, loss: 1.389236, train acc: 0.976384, train avg acc: 0.965949
+Test 161, loss: 1.477834, test acc: 0.910049, test avg acc: 0.881616, lr: 0.028305, epoch time: 151.9s, peak mem: 5362 MB
+Train 162, loss: 1.382697, train acc: 0.978318, train avg acc: 0.966926
+Test 162, loss: 1.493795, test acc: 0.899514, test avg acc: 0.870645, lr: 0.027751, epoch time: 151.3s, peak mem: 5362 MB
+Train 163, loss: 1.383623, train acc: 0.976588, train avg acc: 0.964678
+Test 163, loss: 1.455476, test acc: 0.917342, test avg acc: 0.885785, lr: 0.027200, epoch time: 151.8s, peak mem: 5362 MB
+Train 164, loss: 1.383544, train acc: 0.977504, train avg acc: 0.965234
+Test 164, loss: 1.453193, test acc: 0.929498, test avg acc: 0.896628, lr: 0.026653, epoch time: 151.6s, peak mem: 5362 MB
+Train 165, loss: 1.382058, train acc: 0.976486, train avg acc: 0.965446
+Test 165, loss: 1.477276, test acc: 0.910049, test avg acc: 0.887581, lr: 0.026110, epoch time: 151.8s, peak mem: 5362 MB
+Train 166, loss: 1.380744, train acc: 0.978420, train avg acc: 0.967546
+Test 166, loss: 1.450188, test acc: 0.923825, test avg acc: 0.895953, lr: 0.025571, epoch time: 151.8s, peak mem: 5362 MB
+Train 167, loss: 1.379594, train acc: 0.979540, train avg acc: 0.968142
+Test 167, loss: 1.469232, test acc: 0.915721, test avg acc: 0.891076, lr: 0.025035, epoch time: 151.5s, peak mem: 5362 MB
+Train 168, loss: 1.380824, train acc: 0.976486, train avg acc: 0.964504
+Test 168, loss: 1.455675, test acc: 0.915721, test avg acc: 0.878041, lr: 0.024504, epoch time: 151.8s, peak mem: 5362 MB
+Train 169, loss: 1.377524, train acc: 0.978217, train avg acc: 0.967285
+Test 169, loss: 1.454099, test acc: 0.919368, test avg acc: 0.881081, lr: 0.023977, epoch time: 151.4s, peak mem: 5362 MB
+Train 170, loss: 1.375327, train acc: 0.978929, train avg acc: 0.967206
+Test 170, loss: 1.442301, test acc: 0.918963, test avg acc: 0.877663, lr: 0.023453, epoch time: 151.8s, peak mem: 5362 MB
+Train 171, loss: 1.373981, train acc: 0.980863, train avg acc: 0.970966
+Test 171, loss: 1.448802, test acc: 0.925851, test avg acc: 0.881663, lr: 0.022935, epoch time: 151.4s, peak mem: 5362 MB
+Train 172, loss: 1.374404, train acc: 0.979031, train avg acc: 0.969049
+Test 172, loss: 1.458168, test acc: 0.915721, test avg acc: 0.885163, lr: 0.022420, epoch time: 151.9s, peak mem: 5362 MB
+Train 173, loss: 1.371553, train acc: 0.981678, train avg acc: 0.971304
+Test 173, loss: 1.452362, test acc: 0.920989, test avg acc: 0.889448, lr: 0.021910, epoch time: 151.7s, peak mem: 5362 MB
+Train 174, loss: 1.368780, train acc: 0.981474, train avg acc: 0.972015
+Test 174, loss: 1.465596, test acc: 0.915316, test avg acc: 0.884128, lr: 0.021405, epoch time: 151.3s, peak mem: 5362 MB
+Train 175, loss: 1.367323, train acc: 0.983001, train avg acc: 0.974742
+Test 175, loss: 1.454825, test acc: 0.918558, test avg acc: 0.879087, lr: 0.020904, epoch time: 151.4s, peak mem: 5362 MB
+Train 176, loss: 1.367279, train acc: 0.982085, train avg acc: 0.972208
+Test 176, loss: 1.468508, test acc: 0.914911, test avg acc: 0.886424, lr: 0.020407, epoch time: 151.6s, peak mem: 5362 MB
+Train 177, loss: 1.371477, train acc: 0.980863, train avg acc: 0.971759
+Test 177, loss: 1.479419, test acc: 0.903566, test avg acc: 0.877291, lr: 0.019916, epoch time: 151.1s, peak mem: 5362 MB
+Train 178, loss: 1.363639, train acc: 0.983815, train avg acc: 0.974958
+Test 178, loss: 1.450752, test acc: 0.919368, test avg acc: 0.889878, lr: 0.019429, epoch time: 151.9s, peak mem: 5362 MB
+Train 179, loss: 1.362244, train acc: 0.984528, train avg acc: 0.975901
+Test 179, loss: 1.448457, test acc: 0.922609, test avg acc: 0.892122, lr: 0.018948, epoch time: 151.8s, peak mem: 5362 MB
+Train 180, loss: 1.358904, train acc: 0.984528, train avg acc: 0.976552
+Test 180, loss: 1.461738, test acc: 0.915316, test avg acc: 0.889587, lr: 0.018471, epoch time: 151.7s, peak mem: 5362 MB
+Train 181, loss: 1.361852, train acc: 0.984833, train avg acc: 0.977267
+Test 181, loss: 1.454684, test acc: 0.922609, test avg acc: 0.896913, lr: 0.017999, epoch time: 151.8s, peak mem: 5362 MB
+Train 182, loss: 1.360262, train acc: 0.985138, train avg acc: 0.977199
+Test 182, loss: 1.444793, test acc: 0.927472, test avg acc: 0.902291, lr: 0.017532, epoch time: 152.1s, peak mem: 5362 MB
+Train 183, loss: 1.355692, train acc: 0.987378, train avg acc: 0.982036
+Test 183, loss: 1.457782, test acc: 0.911669, test avg acc: 0.880959, lr: 0.017071, epoch time: 151.9s, peak mem: 5362 MB
+Train 184, loss: 1.355519, train acc: 0.985851, train avg acc: 0.978674
+Test 184, loss: 1.450363, test acc: 0.920178, test avg acc: 0.891407, lr: 0.016615, epoch time: 152.1s, peak mem: 5362 MB
+Train 185, loss: 1.356599, train acc: 0.986564, train avg acc: 0.979837
+Test 185, loss: 1.473809, test acc: 0.917747, test avg acc: 0.887081, lr: 0.016164, epoch time: 151.6s, peak mem: 5362 MB
+Train 186, loss: 1.355196, train acc: 0.987683, train avg acc: 0.979909
+Test 186, loss: 1.465931, test acc: 0.909643, test avg acc: 0.891750, lr: 0.015719, epoch time: 151.9s, peak mem: 5362 MB
+Train 187, loss: 1.351453, train acc: 0.987174, train avg acc: 0.980184
+Test 187, loss: 1.449058, test acc: 0.920583, test avg acc: 0.886907, lr: 0.015279, epoch time: 151.9s, peak mem: 5362 MB
+Train 188, loss: 1.351382, train acc: 0.987480, train avg acc: 0.980050
+Test 188, loss: 1.465353, test acc: 0.916937, test avg acc: 0.891209, lr: 0.014845, epoch time: 151.3s, peak mem: 5362 MB
+Namespace(exp_name='dgcnn_1024pts_k20_full', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=250, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+RESUMED from checkpoints/dgcnn_1024pts_k20_full/models/checkpoint_last.t7 at epoch 188 (best test acc so far 0.929498)
+Train 188, loss: 1.351277, train acc: 0.987581, train avg acc: 0.980180
+Test 188, loss: 1.464226, test acc: 0.920178, test avg acc: 0.893203, lr: 0.014845, epoch time: 150.4s, peak mem: 5324 MB
+Train 189, loss: 1.348797, train acc: 0.987887, train avg acc: 0.981744
+Test 189, loss: 1.454333, test acc: 0.919368, test avg acc: 0.888965, lr: 0.014416, epoch time: 149.8s, peak mem: 5362 MB
+Train 190, loss: 1.350410, train acc: 0.988396, train avg acc: 0.983864
+Test 190, loss: 1.448588, test acc: 0.921799, test avg acc: 0.893453, lr: 0.013993, epoch time: 150.1s, peak mem: 5362 MB
+Train 191, loss: 1.347927, train acc: 0.989210, train avg acc: 0.984290
+Test 191, loss: 1.444066, test acc: 0.926661, test avg acc: 0.898535, lr: 0.013576, epoch time: 149.5s, peak mem: 5362 MB
+Train 192, loss: 1.346474, train acc: 0.989414, train avg acc: 0.983980
+Test 192, loss: 1.459899, test acc: 0.919368, test avg acc: 0.891872, lr: 0.013165, epoch time: 149.1s, peak mem: 5362 MB
+Train 193, loss: 1.344899, train acc: 0.989617, train avg acc: 0.984082
+Test 193, loss: 1.452092, test acc: 0.914506, test avg acc: 0.880913, lr: 0.012759, epoch time: 149.3s, peak mem: 5362 MB
+Train 194, loss: 1.343189, train acc: 0.990024, train avg acc: 0.984327
+Test 194, loss: 1.457001, test acc: 0.916126, test avg acc: 0.882709, lr: 0.012360, epoch time: 149.5s, peak mem: 5362 MB
+Train 195, loss: 1.345502, train acc: 0.990330, train avg acc: 0.985021
+Test 195, loss: 1.449745, test acc: 0.915721, test avg acc: 0.882669, lr: 0.011966, epoch time: 149.3s, peak mem: 5362 MB
+Train 196, loss: 1.342263, train acc: 0.990533, train avg acc: 0.984791
+Test 196, loss: 1.447835, test acc: 0.924230, test avg acc: 0.889366, lr: 0.011579, epoch time: 149.4s, peak mem: 5362 MB
+Train 197, loss: 1.341155, train acc: 0.991551, train avg acc: 0.986950
+Test 197, loss: 1.454968, test acc: 0.919368, test avg acc: 0.890081, lr: 0.011197, epoch time: 150.3s, peak mem: 5362 MB
+Train 198, loss: 1.340981, train acc: 0.990228, train avg acc: 0.985845
+Test 198, loss: 1.446446, test acc: 0.922204, test avg acc: 0.881547, lr: 0.010822, epoch time: 150.1s, peak mem: 5362 MB
+Train 199, loss: 1.336253, train acc: 0.993994, train avg acc: 0.989840
+Test 199, loss: 1.462592, test acc: 0.911669, test avg acc: 0.882250, lr: 0.010454, epoch time: 149.4s, peak mem: 5362 MB
+Train 200, loss: 1.337826, train acc: 0.991144, train avg acc: 0.986770
+Test 200, loss: 1.443700, test acc: 0.928282, test avg acc: 0.892738, lr: 0.010091, epoch time: 149.3s, peak mem: 5362 MB
+Train 201, loss: 1.336653, train acc: 0.992569, train avg acc: 0.988907
+Test 201, loss: 1.450680, test acc: 0.920989, test avg acc: 0.889076, lr: 0.009735, epoch time: 149.2s, peak mem: 5362 MB
+Train 202, loss: 1.338573, train acc: 0.990737, train avg acc: 0.985368
+Test 202, loss: 1.443103, test acc: 0.925851, test avg acc: 0.891081, lr: 0.009386, epoch time: 149.3s, peak mem: 5362 MB
+Train 203, loss: 1.336915, train acc: 0.991653, train avg acc: 0.986981
+Test 203, loss: 1.447117, test acc: 0.923015, test avg acc: 0.893744, lr: 0.009042, epoch time: 149.4s, peak mem: 5362 MB
+Train 204, loss: 1.335757, train acc: 0.991653, train avg acc: 0.986438
+Test 204, loss: 1.439977, test acc: 0.927066, test avg acc: 0.895744, lr: 0.008706, epoch time: 149.4s, peak mem: 5362 MB
+Train 205, loss: 1.333328, train acc: 0.993180, train avg acc: 0.989348
+Test 205, loss: 1.445658, test acc: 0.923015, test avg acc: 0.896378, lr: 0.008376, epoch time: 149.2s, peak mem: 5362 MB
+Train 206, loss: 1.333185, train acc: 0.992264, train avg acc: 0.989161
+Test 206, loss: 1.445248, test acc: 0.923825, test avg acc: 0.891994, lr: 0.008052, epoch time: 150.1s, peak mem: 5362 MB
+Train 207, loss: 1.331181, train acc: 0.993689, train avg acc: 0.990198
+Test 207, loss: 1.444137, test acc: 0.924230, test avg acc: 0.887413, lr: 0.007736, epoch time: 149.6s, peak mem: 5362 MB
+Train 208, loss: 1.330655, train acc: 0.993384, train avg acc: 0.989886
+Test 208, loss: 1.441288, test acc: 0.924230, test avg acc: 0.887994, lr: 0.007426, epoch time: 149.4s, peak mem: 5362 MB
+Train 209, loss: 1.330381, train acc: 0.993689, train avg acc: 0.990459
+Test 209, loss: 1.447219, test acc: 0.918558, test avg acc: 0.882622, lr: 0.007123, epoch time: 149.2s, peak mem: 5362 MB
+Train 210, loss: 1.328965, train acc: 0.994910, train avg acc: 0.992634
+Test 210, loss: 1.451345, test acc: 0.920178, test avg acc: 0.888953, lr: 0.006827, epoch time: 149.2s, peak mem: 5362 MB
+Train 211, loss: 1.331258, train acc: 0.993994, train avg acc: 0.990913
+Test 211, loss: 1.456446, test acc: 0.915316, test avg acc: 0.882541, lr: 0.006537, epoch time: 149.6s, peak mem: 5362 MB
+Train 212, loss: 1.327306, train acc: 0.994503, train avg acc: 0.991550
+Test 212, loss: 1.445420, test acc: 0.920583, test avg acc: 0.887831, lr: 0.006255, epoch time: 150.2s, peak mem: 5362 MB
+Train 213, loss: 1.328635, train acc: 0.994401, train avg acc: 0.991118
+Test 213, loss: 1.449135, test acc: 0.922204, test avg acc: 0.892669, lr: 0.005979, epoch time: 149.6s, peak mem: 5362 MB
+Train 214, loss: 1.329458, train acc: 0.993689, train avg acc: 0.990524
+Test 214, loss: 1.448425, test acc: 0.923825, test avg acc: 0.893709, lr: 0.005711, epoch time: 149.2s, peak mem: 5362 MB
+Train 215, loss: 1.327011, train acc: 0.995318, train avg acc: 0.993303
+Test 215, loss: 1.441581, test acc: 0.924635, test avg acc: 0.889076, lr: 0.005450, epoch time: 149.3s, peak mem: 5362 MB
+Train 216, loss: 1.324493, train acc: 0.995928, train avg acc: 0.993848
+Test 216, loss: 1.447620, test acc: 0.919773, test avg acc: 0.889959, lr: 0.005196, epoch time: 149.3s, peak mem: 5362 MB
+Train 217, loss: 1.326256, train acc: 0.995114, train avg acc: 0.992483
+Test 217, loss: 1.444852, test acc: 0.921799, test avg acc: 0.885500, lr: 0.004949, epoch time: 149.4s, peak mem: 5362 MB
+Train 218, loss: 1.326857, train acc: 0.993689, train avg acc: 0.990380
+Test 218, loss: 1.443491, test acc: 0.921799, test avg acc: 0.888663, lr: 0.004709, epoch time: 149.9s, peak mem: 5362 MB
+Train 219, loss: 1.323649, train acc: 0.995318, train avg acc: 0.992277
+Test 219, loss: 1.446127, test acc: 0.920583, test avg acc: 0.891872, lr: 0.004476, epoch time: 149.8s, peak mem: 5362 MB
+Train 220, loss: 1.322693, train acc: 0.996336, train avg acc: 0.994143
+Test 220, loss: 1.446878, test acc: 0.917342, test avg acc: 0.884831, lr: 0.004251, epoch time: 150.2s, peak mem: 5362 MB
+Train 221, loss: 1.323484, train acc: 0.996234, train avg acc: 0.994294
+Test 221, loss: 1.446219, test acc: 0.919773, test avg acc: 0.891291, lr: 0.004033, epoch time: 149.3s, peak mem: 5362 MB
+Train 222, loss: 1.324239, train acc: 0.995318, train avg acc: 0.993404
+Test 222, loss: 1.450906, test acc: 0.920583, test avg acc: 0.892041, lr: 0.003822, epoch time: 149.1s, peak mem: 5362 MB
+Train 223, loss: 1.323013, train acc: 0.995725, train avg acc: 0.993358
+Test 223, loss: 1.448071, test acc: 0.919368, test avg acc: 0.889081, lr: 0.003619, epoch time: 149.4s, peak mem: 5362 MB
+Train 224, loss: 1.322986, train acc: 0.996336, train avg acc: 0.994246
+Test 224, loss: 1.445139, test acc: 0.920178, test avg acc: 0.888291, lr: 0.003423, epoch time: 150.0s, peak mem: 5362 MB
+Train 225, loss: 1.322711, train acc: 0.995928, train avg acc: 0.994731
+Test 225, loss: 1.446977, test acc: 0.918963, test avg acc: 0.886750, lr: 0.003234, epoch time: 150.1s, peak mem: 5362 MB
+Train 226, loss: 1.323413, train acc: 0.995827, train avg acc: 0.993364
+Test 226, loss: 1.445341, test acc: 0.923015, test avg acc: 0.893535, lr: 0.003053, epoch time: 149.2s, peak mem: 5362 MB
+Train 227, loss: 1.320041, train acc: 0.996336, train avg acc: 0.994449
+Test 227, loss: 1.443039, test acc: 0.923420, test avg acc: 0.894826, lr: 0.002880, epoch time: 149.3s, peak mem: 5362 MB
+Train 228, loss: 1.324137, train acc: 0.995012, train avg acc: 0.992617
+Test 228, loss: 1.442827, test acc: 0.920178, test avg acc: 0.889703, lr: 0.002714, epoch time: 149.5s, peak mem: 5362 MB
+Train 229, loss: 1.320833, train acc: 0.997353, train avg acc: 0.995774
+Test 229, loss: 1.443076, test acc: 0.920178, test avg acc: 0.893663, lr: 0.002555, epoch time: 149.4s, peak mem: 5362 MB
+Train 230, loss: 1.320174, train acc: 0.996641, train avg acc: 0.995141
+Test 230, loss: 1.442484, test acc: 0.921394, test avg acc: 0.890413, lr: 0.002404, epoch time: 149.1s, peak mem: 5362 MB
+Train 231, loss: 1.318881, train acc: 0.996946, train avg acc: 0.995128
+Test 231, loss: 1.442132, test acc: 0.922609, test avg acc: 0.888041, lr: 0.002261, epoch time: 149.6s, peak mem: 5362 MB
+Train 232, loss: 1.318926, train acc: 0.996743, train avg acc: 0.994987
+Test 232, loss: 1.442600, test acc: 0.919368, test avg acc: 0.888837, lr: 0.002125, epoch time: 150.1s, peak mem: 5362 MB
+Train 233, loss: 1.320763, train acc: 0.996234, train avg acc: 0.994653
+Test 233, loss: 1.441188, test acc: 0.923825, test avg acc: 0.894913, lr: 0.001997, epoch time: 149.4s, peak mem: 5362 MB
+Train 234, loss: 1.320442, train acc: 0.995725, train avg acc: 0.993472
+Test 234, loss: 1.444009, test acc: 0.923420, test avg acc: 0.893907, lr: 0.001877, epoch time: 149.4s, peak mem: 5362 MB
+Train 235, loss: 1.318654, train acc: 0.996132, train avg acc: 0.994001
+Test 235, loss: 1.446179, test acc: 0.920989, test avg acc: 0.891244, lr: 0.001764, epoch time: 149.1s, peak mem: 5362 MB
+Train 236, loss: 1.319864, train acc: 0.996234, train avg acc: 0.994449
+Test 236, loss: 1.446530, test acc: 0.921394, test avg acc: 0.890372, lr: 0.001659, epoch time: 149.4s, peak mem: 5362 MB
+Train 237, loss: 1.319004, train acc: 0.995928, train avg acc: 0.993812
+Test 237, loss: 1.440882, test acc: 0.923015, test avg acc: 0.891453, lr: 0.001562, epoch time: 149.5s, peak mem: 5362 MB
+Train 238, loss: 1.319211, train acc: 0.996539, train avg acc: 0.994583
+Test 238, loss: 1.445655, test acc: 0.920583, test avg acc: 0.887913, lr: 0.001472, epoch time: 150.0s, peak mem: 5362 MB
+Train 239, loss: 1.319253, train acc: 0.995725, train avg acc: 0.993641
+Test 239, loss: 1.445510, test acc: 0.922204, test avg acc: 0.891953, lr: 0.001390, epoch time: 149.3s, peak mem: 5362 MB
+Train 240, loss: 1.318559, train acc: 0.997048, train avg acc: 0.995254
+Test 240, loss: 1.440964, test acc: 0.921799, test avg acc: 0.892663, lr: 0.001316, epoch time: 149.4s, peak mem: 5362 MB
+Train 241, loss: 1.319841, train acc: 0.995012, train avg acc: 0.991752
+Test 241, loss: 1.443976, test acc: 0.924230, test avg acc: 0.896244, lr: 0.001250, epoch time: 149.5s, peak mem: 5362 MB
+Train 242, loss: 1.317156, train acc: 0.996539, train avg acc: 0.995467
+Test 242, loss: 1.441002, test acc: 0.923015, test avg acc: 0.892413, lr: 0.001191, epoch time: 149.3s, peak mem: 5362 MB
+Train 243, loss: 1.319610, train acc: 0.996336, train avg acc: 0.994894
+Test 243, loss: 1.445973, test acc: 0.920178, test avg acc: 0.892622, lr: 0.001141, epoch time: 149.6s, peak mem: 5362 MB
+Train 244, loss: 1.317549, train acc: 0.995928, train avg acc: 0.993699
+Test 244, loss: 1.443305, test acc: 0.925446, test avg acc: 0.898076, lr: 0.001098, epoch time: 150.0s, peak mem: 5362 MB
+Train 245, loss: 1.318023, train acc: 0.997048, train avg acc: 0.995658
+Test 245, loss: 1.444237, test acc: 0.920989, test avg acc: 0.889081, lr: 0.001063, epoch time: 150.3s, peak mem: 5362 MB
+Train 246, loss: 1.317705, train acc: 0.996132, train avg acc: 0.994410
+Test 246, loss: 1.443535, test acc: 0.922609, test avg acc: 0.893326, lr: 0.001035, epoch time: 150.0s, peak mem: 5362 MB
+Train 247, loss: 1.318229, train acc: 0.996437, train avg acc: 0.994677
+Test 247, loss: 1.442346, test acc: 0.923420, test avg acc: 0.888785, lr: 0.001016, epoch time: 149.5s, peak mem: 5362 MB
+Train 248, loss: 1.317691, train acc: 0.996539, train avg acc: 0.994966
+Test 248, loss: 1.443991, test acc: 0.925041, test avg acc: 0.893581, lr: 0.001004, epoch time: 149.6s, peak mem: 5362 MB
+Train 249, loss: 1.316813, train acc: 0.996946, train avg acc: 0.994747
+Test 249, loss: 1.440645, test acc: 0.923420, test avg acc: 0.890541, lr: 0.001000, epoch time: 149.7s, peak mem: 5362 MB
+Namespace(exp_name='dgcnn_1024pts_k20_full', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=250, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+RESUMED from checkpoints/dgcnn_1024pts_k20_full/models/checkpoint_last.t7 at epoch 250 (best test acc so far 0.929498)

@@ -1,0 +1,7 @@
+[PASS] parameter count 1,809,576 (expected 1,809,576)
+[PASS] pretrained model.1024.t7 loads into DGCNN(k=20)
+[PASS] permutation invariance: same predictions=True, max |dlogits| = 4.77e-07 (tiny differences can come from k-NN ties / float order)
+[INFO] train: 9840 shapes [2048, 2048, 2048, 2048, 1648], labels 0..39, max ||p|| in [1.000, 1.000]  (paper: 9,843 / 2,468)
+[INFO] test: 2468 shapes [2048, 420], labels 0..39, max ||p|| in [1.000, 1.000]  (paper: 9,843 / 2,468)
+
+ALL CHECKS PASSED

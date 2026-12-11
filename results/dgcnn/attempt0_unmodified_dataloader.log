@@ -1,0 +1,11 @@
+--2026-12-06 05:40:54--  https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip
+Resolving shapenet.cs.stanford.edu (shapenet.cs.stanford.edu)... 171.67.77.19
+Connecting to shapenet.cs.stanford.edu (shapenet.cs.stanford.edu)|171.67.77.19|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-06 05:43:10--  (try: 2)  https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip
+Connecting to shapenet.cs.stanford.edu (shapenet.cs.stanford.edu)|171.67.77.19|:443... failed: Connection timed out.
+Retrying.
+
+--2026-12-06 05:45:27--  (try: 3)  https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip
+Connecting to shapenet.cs.stanford.edu (shapenet.cs.stanford.edu)|171.67.77.19|:443... 

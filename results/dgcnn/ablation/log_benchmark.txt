@@ -1,0 +1,54 @@
+[W1207 16:30:56.445272541 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1342177280 bytes (free: 880607232, total: 15637086208).
+[W1207 16:31:04.117325453 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 1342177280 bytes (free: 1149042688, total: 15637086208).
+[W1207 16:31:05.638392083 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2684354560 bytes (free: 1419575296, total: 15637086208).
+[W1207 16:31:05.638591368 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2684354560 bytes (free: 1419575296, total: 15637086208).
+[W1207 16:31:06.249309415 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2013265920 bytes (free: 679280640, total: 15637086208).
+[W1207 16:31:06.577246667 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2013265920 bytes (free: 1887240192, total: 15637086208).
+[W1207 16:31:06.990558418 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2013265920 bytes (free: 779943936, total: 15637086208).
+[W1207 16:31:06.128326403 CUDACachingAllocator.cpp:3934] memory allocation failed with OOM on device 0 while trying to allocate 2013265920 bytes (free: 880607232, total: 15637086208).
+device: Tesla T4
+N=  512 k= 10 B= 32: 0.119 s/step, peak 1421 MB
+N=  512 k= 20 B= 32: 0.204 s/step, peak 2677 MB
+N=  512 k= 40 B= 32: 0.375 s/step, peak 5251 MB
+N= 1024 k= 10 B= 32: 0.260 s/step, peak 2803 MB
+N= 1024 k= 20 B= 32: 0.434 s/step, peak 5315 MB
+N= 1024 k= 40 B= 32: 0.985 s/step, peak 10465 MB
+N= 2048 k= 10 B= 32: 0.633 s/step, peak 5570 MB
+N= 2048 k= 20 B= 32: 1.176 s/step, peak 10593 MB
+N= 2048 k= 40 B= 32: OUT OF MEMORY (CUDA out of memory. Tried to allocate 2.50 GiB. GPU 0 has a total capacity of 14.56 GiB of which 1.32 GiB is free. Inclu)
+N= 2048 k= 40 B= 24: OUT OF MEMORY (CUDA out of memory. Tried to allocate 1.88 GiB. GPU 0 has a total capacity of 14.56 GiB of which 839.81 MiB is free. Inc)
+N= 2048 k= 40 B= 16: 1.074 s/step, peak 10465 MB  [ok (largest fitting batch)]
+DGCNN: 1,809,576 params, state_dict 7.3 MB, +SGD 14.5 MB, +Adam 21.8 MB | B=1: 6.81 ms, B=16: 103.07 ms, B=32: 206.75 ms
+PointNet with T-Net: 3,480,049 params, state_dict 14.0 MB, +SGD 28.0 MB, +Adam 41.9 MB | B=1: 3.72 ms, B=16: 17.32 ms, B=32: 34.09 ms
+PointNet without T-Net: 819,624 params, state_dict 3.3 MB, +SGD 6.6 MB, +Adam 9.9 MB | B=1: 1.37 ms, B=16: 6.13 ms, B=32: 12.02 ms
+## k-NN memory / time scaling (training step, official optimizer and loss)
+
+| N | k | batch | status | time/step (s) | peak allocated memory (MB) | est. epoch (min) |
+|---|---|---|---|---|---|---|
+| 512 | 10 | 32 | ok | 0.119 | 1421 | 0.6 |
+| 512 | 20 | 32 | ok | 0.204 | 2677 | 1.0 |
+| 512 | 40 | 32 | ok | 0.375 | 5251 | 1.9 |
+| 1024 | 10 | 32 | ok | 0.260 | 2803 | 1.3 |
+| 1024 | 20 | 32 | ok | 0.434 | 5315 | 2.2 |
+| 1024 | 40 | 32 | ok | 0.985 | 10465 | 5.0 |
+| 2048 | 10 | 32 | ok | 0.633 | 5570 | 3.2 |
+| 2048 | 20 | 32 | ok | 1.176 | 10593 | 6.0 |
+| 2048 | 40 | 32 | OOM | – | – | – |
+| 2048 | 40 | 24 | OOM | – | – | – |
+| 2048 | 40 | 16 | ok (largest fitting batch) | 1.074 | 10465 | 11.0 |
+
+Estimated epoch time = time/step × floor(9840 / batch), training steps only (no data loading, no test pass).
+
+![knn scaling](knn_scaling.png)
+
+## Table 3: model complexity
+
+| Model | Params | fp32 weights (MB) | state_dict file (MB) | + SGD momentum (MB) | + Adam state (MB) | **Paper size (MB)** | fwd ms, batch 1 | fwd ms, batch 16 | fwd ms, batch 32 | **Paper time (ms)** |
+|---|---|---|---|---|---|---|---|---|---|---|
+| DGCNN | 1,809,576 | 7.2 | 7.3 | 14.5 | 21.8 | 21 | 6.81 | 103.07 | 206.75 | 27.2 |
+| PointNet with T-Net | 3,480,049 | 13.9 | 14.0 | 28.0 | 41.9 | 40 | 3.72 | 17.32 | 34.09 | 16.6 |
+| PointNet without T-Net | 819,624 | 3.3 | 3.3 | 6.6 | 9.9 | 9.4 | 1.37 | 6.13 | 12.02 | 6.8 |
+
+Paper: GPU, batch size and timing protocol for Table 3 are not stated. Forward time here: median of 30 runs after 10 warm-up runs, 1024 points, eval mode, `torch.no_grad()`, CUDA-synchronised.
+Size hypothesis: the paper's sizes are ≈ 3 × fp32 weights, as a checkpoint holding weights + 2 Adam moment buffers would be. Compare the '+ Adam state' column with the paper column.
+

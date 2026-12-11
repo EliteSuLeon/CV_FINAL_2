@@ -1,0 +1,6 @@
+Namespace(exp_name='dgcnn_1024pts_k20_small', model='dgcnn', dataset='modelnet40', batch_size=32, test_batch_size=16, epochs=2, use_sgd=True, lr=0.001, momentum=0.9, no_cuda=False, seed=1, eval=False, num_points=1024, dropout=0.5, emb_dims=1024, k=20, model_path='')
+Using GPU : 0 from 1 devices
+Train 0, loss: 2.716796, train acc: 0.449613, train avg acc: 0.278905
+Test 0, loss: 2.109633, test acc: 0.662075, test avg acc: 0.550977, lr: 0.050500, epoch time: 155.6s, peak mem: 5316 MB
+Train 1, loss: 2.188031, train acc: 0.648208, train avg acc: 0.477440
+Test 1, loss: 1.948361, test acc: 0.762966, test avg acc: 0.618110, lr: 0.001000, epoch time: 162.0s, peak mem: 5353 MB

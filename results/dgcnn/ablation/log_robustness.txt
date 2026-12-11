@@ -1,0 +1,59 @@
+test set: 2468 shapes, device cuda
+
+=== DGCNN pretrained (authors): clean OA 0.9299, mean class acc 0.9015
+  permutation: OA 0.9301 ± 0.0002, predictions changed 0.041 % (max), max |dlogit| 1.05e-01
+  Y rotation OA: 0°:0.930, 90°:0.581, 180°:0.742, 270°:0.560
+  SO(3): OA 0.1496 ± 0.0054
+  dropout (random) OA: 1024:0.930, 768:0.911, 512:0.837, 384:0.705, 256:0.398, 128:0.075
+  (821 s)
+
+=== DGCNN yours (final epoch): clean OA 0.9234, mean class acc 0.8905
+  permutation: OA 0.9234 ± 0.0000, predictions changed 0.000 % (max), max |dlogit| 1.39e-01
+  Y rotation OA: 0°:0.923, 90°:0.584, 180°:0.740, 270°:0.566
+  SO(3): OA 0.1509 ± 0.0032
+  dropout (random) OA: 1024:0.923, 768:0.905, 512:0.837, 384:0.712, 256:0.437, 128:0.101
+  (820 s)
+
+=== PointNet with T-Net: clean OA 0.8906, mean class acc 0.8640
+  permutation: OA 0.8906 ± 0.0000, predictions changed 0.000 % (max), max |dlogit| 0.00e+00
+  Y rotation OA: 0°:0.891, 90°:0.888, 180°:0.884, 270°:0.886
+  SO(3): OA 0.1088 ± 0.0043
+  dropout (random) OA: 1024:0.891, 768:0.886, 512:0.870, 384:0.848, 256:0.778, 128:0.580
+  (147 s)
+
+=== PointNet without T-Net: clean OA 0.8651, mean class acc 0.8335
+  permutation: OA 0.8651 ± 0.0000, predictions changed 0.000 % (max), max |dlogit| 0.00e+00
+  Y rotation OA: 0°:0.865, 90°:0.866, 180°:0.862, 270°:0.862
+  SO(3): OA 0.1178 ± 0.0031
+  dropout (random) OA: 1024:0.865, 768:0.859, 512:0.842, 384:0.815, 256:0.752, 128:0.566
+  (58 s)
+## Robustness tests (test-time only)
+
+| Model | Clean OA | Permuted OA (mean ± std, 10 perms) | Max predictions changed | Y-rot OA (mean over 24 angles) | Y-rot OA (min) | SO(3) OA (mean ± std) |
+|---|---|---|---|---|---|---|
+| DGCNN pretrained (authors) | 93.0 % | 93.01 ± 0.02 % | 0.04 % | 66.9 % | 48.9 % | 15.0 ± 0.5 % |
+| DGCNN yours (final epoch) | 92.3 % | 92.34 ± 0.00 % | 0.00 % | 66.8 % | 50.5 % | 15.1 ± 0.3 % |
+| PointNet with T-Net | 89.1 % | 89.06 ± 0.00 % | 0.00 % | 88.5 % | 88.0 % | 10.9 ± 0.4 % |
+| PointNet without T-Net | 86.5 % | 86.51 ± 0.00 % | 0.00 % | 86.5 % | 86.2 % | 11.8 ± 0.3 % |
+
+Point dropout, overall accuracy (random: mean of 3 seeds; FPS: 1 seed):
+
+| Model | Method | 1024 | 768 | 512 | 384 | 256 | 128 |
+|---|---|---|---|---|---|---|---|
+| DGCNN pretrained (authors) | random | 93.0 | 91.1 | 83.7 | 70.5 | 39.8 | 7.5 |
+| DGCNN pretrained (authors) | fps | 93.0 | 91.2 | 85.6 | 76.1 | 48.9 | 9.9 |
+| DGCNN yours (final epoch) | random | 92.3 | 90.5 | 83.7 | 71.2 | 43.7 | 10.1 |
+| DGCNN yours (final epoch) | fps | 92.3 | 91.6 | 86.9 | 76.6 | 52.3 | 12.8 |
+| PointNet with T-Net | random | 89.1 | 88.6 | 87.0 | 84.8 | 77.8 | 58.0 |
+| PointNet with T-Net | fps | 89.1 | 88.9 | 88.2 | 87.4 | 84.6 | 73.8 |
+| PointNet without T-Net | random | 86.5 | 85.9 | 84.2 | 81.5 | 75.2 | 56.6 |
+| PointNet without T-Net | fps | 86.5 | 86.5 | 85.4 | 84.9 | 82.0 | 71.7 |
+
+Paper (DGCNN, Fig. 5, random dropout): only described qualitatively: reasonable results with half the points dropped, sharp degradation below 512 points.
+
+![rotation](rotation_y.png)
+
+![dropout](point_dropout.png)
+
+![examples](transform_examples.png)
+

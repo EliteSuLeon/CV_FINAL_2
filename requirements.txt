@@ -1,0 +1,8 @@
+# Versions of the Google Colab runtime used for all runs (Python 3.13.16, Tesla T4, CUDA 13.0).
+
+torch==2.14.1+cu130
+numpy==2.4.6
+h5py==3.14.0
+scikit-learn==1.6.1
+scipy==1.16.3
+matplotlib==3.10.0

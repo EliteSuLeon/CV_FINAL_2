@@ -1,0 +1,29 @@
+{
+  "run": "dgcnn_1024pts_k20_full",
+  "epochs_logged": 250,
+  "paper": {
+    "overall_acc": 0.929,
+    "class_acc": 0.902
+  },
+  "final_epoch": 249,
+  "final_epoch_test_acc": 0.92342,
+  "final_epoch_test_class_acc": 0.890541,
+  "best_epoch": 164,
+  "best_epoch_test_acc": 0.929498,
+  "best_epoch_test_class_acc": 0.896628,
+  "eval_model_t7_best": {
+    "overall_acc": 0.929498,
+    "class_acc": 0.896628
+  },
+  "eval_model_last": {
+    "overall_acc": 0.92342,
+    "class_acc": 0.890541
+  },
+  "eval_pretrained": {
+    "overall_acc": 0.929903,
+    "class_acc": 0.901494
+  },
+  "mean_epoch_time_s": 154.904,
+  "total_train_time_h": 10.757222222222222,
+  "peak_mem_mb": 5362.0
+}

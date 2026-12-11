@@ -1,0 +1,5 @@
+trying https://shapenet.cs.stanford.edu/media/modelnet40_ply_hdf5_2048.zip
+  FAILED: URLError: <urlopen error timed out>
+trying https://huggingface.co/datasets/zhangtao-whu/point_cloud_datasets/resolve/main/pcm/modelnet40_ply_hdf5_2048.zip
+  OK, 415 MB
+md5 9c68e2769c37f914cfbaba4b1f4eeafa -> DIFFERS FROM the original zip (c9ab8e6dfb16f67afdab25e155c79e59)

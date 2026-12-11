@@ -1,0 +1,61 @@
+diff --git a/pytorch/main.py b/pytorch/main.py
+index 3f45f26..cc58535 100644
+--- a/pytorch/main.py
++++ b/pytorch/main.py
+@@ -11,6 +11,7 @@
+ from __future__ import print_function
+ import os
+ import argparse
++import time  # [patch log_extras]
+ import torch
+ import torch.nn as nn
+ import torch.nn.functional as F
+@@ -68,8 +69,25 @@ def train(args, io):
+     criterion = cal_loss
+ 
+     best_test_acc = 0
+-    for epoch in range(args.epochs):
++    # [patch resume] continue an interrupted run (Colab disconnects)
++    start_epoch = 0
++    ckpt_last = 'checkpoints/%s/models/checkpoint_last.t7' % args.exp_name
++    if os.path.exists(ckpt_last):
++        ck = torch.load(ckpt_last, map_location=device, weights_only=False)
++        model.load_state_dict(ck['model'])
++        opt.load_state_dict(ck['opt'])
++        scheduler.load_state_dict(ck['scheduler'])
++        best_test_acc = ck['best_test_acc']
++        start_epoch = ck['epoch'] + 1
++        torch.set_rng_state(ck['torch_rng'].cpu())
++        if ck.get('cuda_rng') is not None and torch.cuda.is_available():
++            torch.cuda.set_rng_state_all([s.cpu() for s in ck['cuda_rng']])
++        np.random.set_state(ck['np_rng'])
++        io.cprint('RESUMED from %s at epoch %d (best test acc so far %.6f)' % (ckpt_last, start_epoch, best_test_acc))
++    for epoch in range(start_epoch, args.epochs):
+         scheduler.step()
++        _t0 = time.time()  # [patch log_extras]
++        if torch.cuda.is_available(): torch.cuda.reset_peak_memory_stats()
+         ####################
+         # Train
+         ####################
+@@ -129,10 +147,21 @@ def train(args, io):
+                                                                               test_loss*1.0/count,
+                                                                               test_acc,
+                                                                               avg_per_class_acc)
++        outstr += ', lr: %.6f, epoch time: %.1fs, peak mem: %.0f MB' % (  # [patch log_extras]
++            opt.param_groups[0]['lr'], time.time() - _t0,
++            torch.cuda.max_memory_allocated() / 2**20 if torch.cuda.is_available() else 0.0)
+         io.cprint(outstr)
+         if test_acc >= best_test_acc:
+             best_test_acc = test_acc
+             torch.save(model.state_dict(), 'checkpoints/%s/models/model.t7' % args.exp_name)
++        # [patch resume] final-epoch weights + full training state, written atomically
++        torch.save(model.state_dict(), 'checkpoints/%s/models/model_last.t7' % args.exp_name)
++        torch.save({'model': model.state_dict(), 'opt': opt.state_dict(),
++                    'scheduler': scheduler.state_dict(), 'epoch': epoch,
++                    'best_test_acc': best_test_acc, 'torch_rng': torch.get_rng_state(),
++                    'cuda_rng': torch.cuda.get_rng_state_all() if torch.cuda.is_available() else None,
++                    'np_rng': np.random.get_state()}, ckpt_last + '.tmp')
++        os.replace(ckpt_last + '.tmp', ckpt_last)
+ 
+ 
+ def test(args, io):
