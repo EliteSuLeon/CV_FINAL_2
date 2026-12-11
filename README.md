@@ -6,6 +6,13 @@
 
 **Trained weights (last epoch):** https://drive.google.com/file/d/10HIXvhNMArmTAgU42XKh_QeYWcmTrOm7/view?usp=share_link
 
+## Notebooks
+
+The experiments were run with a different project structure. All scripts were written into Google Drive by the notebook itself. For submission, the project was restructured into this repository, with the scripts in `src/` and the logs in `results/`.
+
+- `notebooks/notebook_with_output`: the notebook as it was run, with all saved outputs. It shows the results but uses the old structure.
+- `notebooks/notebook_restructured`: the same pipeline adapted to this repository. **Use this one to run the reproduction.**
+
 ## Environment setup
 
 Google Colab, T4 GPU (`Runtime → Change runtime type → T4 GPU`). Everything is preinstalled there.
@@ -19,29 +26,9 @@ pip install -r requirements.txt --extra-index-url https://download.pytorch.org/w
 
 ## Reproduction
 
-Evaluates my trained model and runs the ablation study, without retraining.
+1. Open `notebooks/notebook_restructured` in Colab.
+2. `Runtime → Run all`.
 
-1. Open `notebooks/DGCNN_ablation_run.ipynb` in Colab.
-2. Insert a new cell at the top and run it. It copies my run into your Drive, where the notebook expects it:
+The notebook clones this repository, downloads ModelNet40 and my trained weights, evaluates the weights and runs the ablation study. This takes about 45 minutes; data and results are stored in `MyDrive/CV_Final_2/`.
 
-```python
-from google.colab import drive; drive.mount("/content/drive")
-D = "/content/drive/MyDrive/CV_Final_2/runs_dgcnn/dgcnn_1024pts_k20_full"
-!mkdir -p {D}/models
-!gdown 1SjNdspTDC1wSGhcknRcJ0i0PELCD6_hg -O {D}/models/model.t7
-!gdown 10HIXvhNMArmTAgU42XKh_QeYWcmTrOm7 -O {D}/models/model_last.t7
-!gdown RUN_LOG_ID -O {D}/run.log
-!gdown GPU_MONITOR_ID -O {D}/gpu_monitor.csv
-```
-
-3. Set the config cells to:
-
-```python
-RUN_MODE       = "full"
-TRAIN_DGCNN    = False
-TRAIN_POINTNET = False
-```
-
-4. `Runtime → Run all`.
-
-To retrain from scratch instead, skip step 2 and set `TRAIN_DGCNN = True`. Training takes about 11 GPU hours; if Colab disconnects, run all cells again and training resumes where it stopped.
+To retrain from scratch, set `TRAIN_DGCNN = True` in the config cell before running. Training takes about 11 GPU hours. If Colab disconnects, run all cells again and training resumes from the last finished epoch.
